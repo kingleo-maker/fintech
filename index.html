@@ -37,7 +37,7 @@ input,select{width:100%;padding:13px;margin:6px 0 10px;border-radius:12px;border
 </style>
 </head>
 <body>
-<header><div class="logoRow"><img src="logo.jpg" alt="logo"><div class="logo">KING'S<span> WALLET</span></div></div><div class="pill">V2 • CRYPTO</div></header>
+<header><div class="logoRow"><img src="logo.jpg" alt="logo"><div class="logo">KING'S<span> WALLET</span></div></div><div class="pill">#357695</div></header>
 <div class="wrap">
 <div id="msgTop">✅ Welcome back, King 👑</div>
 <div class="card" id="authBox" style="text-align:center">
@@ -47,7 +47,7 @@ input,select{width:100%;padding:13px;margin:6px 0 10px;border-radius:12px;border
 
 <label style="text-align:left">Password</label><input type="password" value="123456">
 <a href="#dash" class="btn btnGold" style="display:block;text-align:center;text-decoration:none;padding:14px;border-radius:12px;font-weight:900">LOGIN TO WALLET →</a>
-<p class="small" style="margin-top:10px">Demo: ₦100,000 • 0.002 BTC • 150 USDT</p>
+<p class="small" style="margin-top:10px">Demo: ₦100,000,000 • 0.002 BTC • 150 USDT</p>
 </div>
 <div id="dash">
 <div class="darkCard">
@@ -75,7 +75,7 @@ input,select{width:100%;padding:13px;margin:6px 0 10px;border-radius:12px;border
 </div>
 </div>
 <script>
-var balance=100000; var balVisible=false;
+var balance=100000000; var balVisible=false;
 function toggleBal(){ balVisible=!balVisible; document.getElementById('bal').innerText=balVisible?'₦'+balance.toLocaleString()+'.00':'₦****'; document.getElementById('eyeBtn').innerText=balVisible?'🙈':'👁️'; document.getElementById('balHint').innerText=balVisible?'Tap eye to hide • ≈ $67.12 USD':'Tap eye to show balance • ≈ $67.12 USD';
 document.getElementById('btcVal').innerText=balVisible?'₦312,450':'₦**'; document.getElementById('ethVal').innerText=balVisible?'₦198,700':'₦'; document.getElementById('usdtVal').innerText=balVisible?'₦225,000':'₦'; document.getElementById('solVal').innerText=balVisible?'₦98,300':'₦**'; }
 function showService(s){ ['send','receive','buy','swap'].forEach(function(x){ document.getElementById('s'+x.charAt(0).toUpperCase()+x.slice(1)).classList.toggle('hidden',x!==s); document.getElementById('t'+x.charAt(0).toUpperCase()+x.slice(1)).classList.toggle('active',x===s); }); }
